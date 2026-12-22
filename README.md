@@ -1,5 +1,5 @@
 
-## Olá, sou Heloisa Faria 
+## Olá, sou Heloisa Faria 👋
 
 ### 👩🏻 Sobre mim:
 Sou estudante de Sistemas de Informação e Análise e Desenvolvimento de Sistemas, estou sempre aberta a aprender, trocar ideias e colaborar em novos projetos. <br>
